@@ -14,7 +14,9 @@ public class TaboadaTaddeoProvinceArgentine {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        ArgentinaFrame aF = new ArgentinaFrame();
+        aF.setLocationRelativeTo(null);
+        aF.setVisible(true);
     }
     
 }
